@@ -27,7 +27,7 @@ const products = [
     ],
   },
   {
-    title: "Perforated Cable Tray",
+    title: "Walkway Cable Tray",
     description: "Non-slip, durable walkway planks/platforms for safe rooftop and plant access.",
     image: "/products/walkway.jpg",
     specifications: [
@@ -47,7 +47,7 @@ const products = [
     ],
   },
   {
-    title: "Gi Cable Tray",
+    title: "GI Raceway",
     description: "Enclosed trunking system that protects and neatly routes wiring and cables.",
     image: "/products/gi-raceway.jpg",
     specifications: [
@@ -107,7 +107,7 @@ const products = [
     ],
   },
   {
-    title: "Hot Dip Galvanised Cable Tray",
+    title: "Hot Dip Galvanized Perforated Cable Tray",
     description: "Steel tray immersed in molten zinc for unmatched corrosion resistance.",
     image: "/products/hot-dip.webp",
     specifications: [
@@ -147,7 +147,7 @@ const products = [
     ],
   },
   {
-    title: "Powder Coated Cable Tray",
+    title: "Powder Coated Raceway",
     description: "Raceway trunking system finished with a durable, smooth powder coat.",
     image: "/products/powder-coated-raceway.jpg",
     specifications: [
@@ -187,7 +187,7 @@ const products = [
     ],
   },
   {
-    title: "Raceway Cable Tray",
+    title: "Powder Coated Perforated Cable Tray",
     description: "Steel tray with perforations and a high-quality powder coated finish.",
     image: "/products/powder-coated-cable.jpg",
     specifications: [
@@ -227,7 +227,7 @@ const products = [
     ],
   },
   {
-    title: "Cable Trays and Raceways",
+    title: "Hot Dip Ladder Cable Tray",
     description: "Ladder tray protected with a uniform hot dip galvanized coating.",
     image: "/products/hot-dip-ladder.jpg",
     specifications: [
